@@ -1,0 +1,5 @@
+Django>=5.0
+ChatterBot>=1.2.11
+chatterbot-corpus>=1.2.0
+spacy
+pyyaml

@@ -1,1 +1,6 @@
-qrcode[pil]
+Django
+ChatterBot
+chatterbot-corpus
+spacy
+pyyaml
+
